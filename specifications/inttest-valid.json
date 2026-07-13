@@ -1,0 +1,50 @@
+{
+  "filename": "inttest-valid",
+  "entities": [
+    {
+      "id": 1,
+      "mqttname": "temperature",
+      "converter": {
+        "name": "number",
+        "registerTypes": []
+      },
+      "modbusAddress": 0,
+      "registerType": 3,
+      "readonly": true,
+      "icon": "",
+      "converterParameters": {
+        "multiplier": 0.1
+      }
+    }
+  ],
+  "i18n": [
+    {
+      "lang": "en",
+      "texts": [
+        {
+          "textId": "name",
+          "text": "Integration Test Spec"
+        },
+        {
+          "textId": "e1",
+          "text": "Temperature"
+        }
+      ]
+    }
+  ],
+  "files": [],
+  "status": 2,
+  "nextEntityId": 2,
+  "version": "0.5",
+  "testdata": {
+    "holdingRegisters": [
+      {
+        "address": 0,
+        "value": 250
+      }
+    ],
+    "analogInputs": [],
+    "coils": [],
+    "discreteInputs": []
+  }
+}
